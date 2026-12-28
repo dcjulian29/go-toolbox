@@ -28,5 +28,5 @@ func EnsureFileExist(path string, content []byte) error {
 		return err
 	}
 
-	return os.WriteFile(path, content, FileModeReadable)
+	return os.WriteFile(path, content, FileModeReadable) //nolint:gosec // G306: for shared, non-secret files.
 }

@@ -2,11 +2,11 @@ module github.com/dcjulian29/go-toolbox
 
 go 1.26.5
 
-require golang.org/x/sys v0.50.0
+require golang.org/x/sys v0.51.0
 
 require (
 	github.com/theckman/yacspin v0.13.12
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
